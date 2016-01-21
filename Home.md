@@ -22,6 +22,13 @@
 **AliasDlg**:
 - заголовок диалога
 
+**BookmarkDlg** (добавлен полностью):
+- заголовок диалога
+- lblBookmark
+- btnAdd
+- btnRemove
+- btnClose
+
 **GroupDlg**:
 - UserList (заголовки колонок таблицы)
 
@@ -34,6 +41,7 @@
 - mbViewStyle
 - ActSmallView
 - mbInfo
+- ActBookmark
 
 **OuDlg**:
 - заголовок диалога
