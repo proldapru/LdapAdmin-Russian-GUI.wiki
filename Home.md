@@ -22,7 +22,7 @@
 **AliasDlg**:
 - заголовок диалога
 
-**BookmarkDlg** (добавлен полностью):
+**BookmarkDlg** (добавлен в 1.6.1):
 - заголовок диалога
 - lblBookmark
 - btnAdd
@@ -41,7 +41,7 @@
 - mbViewStyle
 - ActSmallView
 - mbInfo
-- ActBookmark
+- ActBookmark (добавлен в 1.6.1)
 
 **OuDlg**:
 - заголовок диалога
