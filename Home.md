@@ -46,6 +46,9 @@
 **OuDlg**:
 - заголовок диалога
 
+**PasswordDlg**:
+- заголовок диалога
+
 **PickupDlg**:
 - FilterLbl
 
