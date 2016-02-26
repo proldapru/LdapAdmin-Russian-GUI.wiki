@@ -29,6 +29,13 @@
 - btnRemove
 - btnClose
 
+**EditEntryFrm**
+- ActCopyName
+- ActCopyValue
+
+**ExportDlg**
+- DetailBtn
+
 **GroupDlg**:
 - UserList (заголовки колонок таблицы)
 
@@ -42,6 +49,7 @@
 - ActSmallView
 - mbInfo
 - ActBookmark (добавлен в 1.6.1)
+- ActGoTo (добавлен в 1.6.1)
 
 **OuDlg**:
 - заголовок диалога
@@ -51,6 +59,7 @@
 
 **PickupDlg**:
 - FilterLbl
+- FilterEdit (свойство left)
 
 **SchemaDlg**:
 - заголовок диалога
@@ -62,3 +71,4 @@
 **UserDlg**:
 - Label41
 - ImagePanel
+- GroupList (заголовки колонок таблицы)
