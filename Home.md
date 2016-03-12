@@ -29,6 +29,9 @@
 - btnRemove
 - btnClose
 
+**ConnListFrm**
+- ViewBtn
+
 **EditEntryFrm**
 - ActCopyName
 - ActCopyValue
@@ -63,6 +66,17 @@
 
 **SchemaDlg**:
 - заголовок диалога
+
+**SearchFrm**
+- Memo1 (свойство left)
+- cbFilters (свойство left)
+- TabSheet4 (добавлен в 1.6.1)
+- Label8 (добавлен в 1.6.1)
+- btnSaveRegEx (добавлен в 1.6.1)
+- btnDeleteRegEx (добавлен в 1.6.1)
+- cbxReGreedy (добавлен в 1.6.1)
+- cbxReCase (добавлен в 1.6.1)
+- cbxReMultiline (добавлен в 1.6.1)
 
 **TransportDlg**:
 - Label1
